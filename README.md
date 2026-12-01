@@ -1,3 +1,3 @@
-https://itsjustmi.github.io/
+Built using HTML and CSS (with a bit of JS)
 
-(easier to copy to test)
+Thanks for viewing!
