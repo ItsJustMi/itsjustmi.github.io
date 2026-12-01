@@ -67,17 +67,12 @@ h1, h2, h3, h4, h5, h6, p {
 body.contact-page {
     display: flex;
     flex-direction: column;
-    min-height: 100vh;
-}
-
-.contact-container {
-    flex: 1;
-    display: flex;
-    flex-direction: column;
     justify-content: center;
     align-items: center;
+    min-height: 100vh;
     text-align: center;
     padding: 20px;
+    box-sizing: border-box;
 }
 
 .email-display {
